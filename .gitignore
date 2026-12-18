@@ -1,0 +1,4 @@
+results/*.pt
+results/log_*.txt
+__pycache__/
+.pytest_cache/
